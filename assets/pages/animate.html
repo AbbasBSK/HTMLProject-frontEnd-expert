@@ -34,11 +34,11 @@
 
 
   @keyframes dropShadow {
-    0%{filter: drop-shadow(0 0 50px rgba(255, 255, 255 , 0.3)); opacity: 0.5;}
-    25%{filter: drop-shadow(0 0 50px rgba(255, 255, 255 , 0.3));  opacity: 1;}
-    50%{filter: drop-shadow(0 0 50px rgba(95, 40, 247 , 0.3));  opacity: 1;}
-    75%{filter: drop-shadow(0 0 50px rgba(255, 250, 117 , 0.3));  opacity: 1;}
-    100%{filter: drop-shadow(0 0 50px rgba(0, 0, 0 , 0.3));opacity: 0.5;} 
+    0%{filter: drop-shadow(0 0 50px rgba(255, 255, 255 , 0.3)); opacity: 0.5; transform:rotate(-30deg)}
+    25%{filter: drop-shadow(0 0 50px rgba(255, 255, 255 , 0.3));  opacity: 1; transform:rotate(-10deg);}
+    50%{filter: drop-shadow(0 0 50px rgba(95, 40, 247 , 0.3));  opacity: 1; transform:rotate(0deg);}
+    75%{filter: drop-shadow(0 0 50px rgba(255, 250, 117 , 0.3));  opacity: 1; transform:rotate(10deg);}
+    100%{filter: drop-shadow(0 0 50px rgba(0, 0, 0 , 0.3));opacity: 0.5; transform:rotate(30deg);} 
   }
 </style>
 <body>
